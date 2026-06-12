@@ -1,0 +1,351 @@
+# =========================================================
+# Multi Model Notes Agent · Professional Edition
+# Git 排除文件清单
+# =========================================================
+
+# ----- 1. 操作系统 / 编辑器 -----
+# Windows
+Thumbs.db
+ehthumbs.db
+ehthumbs_view.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Linux
+*~
+.fuse_hidden*
+.Trash-*
+.nfs*
+
+# VSCode
+.vscode/
+!.vscode/settings.json.example
+!.vscode/extensions.json
+!.vscode/launch.json.example
+*.code-workspace
+.history/
+
+# JetBrains (PyCharm / WebStorm / IntelliJ)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Vim / Emacs / Sublime
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+Session.vim
+Sessionx.vim
+.netrwhist
+*~
+\#*\#
+.\#*
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Cursor
+.cursor/
+.cursorignore
+.cursorrules.bak
+
+# Trae IDE
+.trae/
+
+# =========================================================
+# 2. Python（后端）
+# =========================================================
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+.python-version
+pyvenv.cfg
+
+# 字节码与缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 编译产物
+build/
+dist/
+*.pyc
+*.pyo
+*.pyd
+
+# pip / setuptools
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.pytype/
+dmypy.json
+pyright/
+
+# Jupyter
+.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# Flask / Django（保留以备扩展）
+instance/
+.webassets-cache
+
+# Spyder
+.spyderproject
+.spyproject
+
+# pybuilder
+target/
+
+# =========================================================
+# 3. FastAPI 后端运行时数据（不提交）
+# =========================================================
+
+# SQLite 数据库（含用户、笔记、文档、配置、审计日志等）
+backend/data/app.db
+backend/data/app.db-journal
+backend/data/app.db-shm
+backend/data/app.db-wal
+
+# Chroma 向量库持久化
+backend/data/chroma/
+backend/data/chroma
+backend/data/chroma_tmp/
+
+# 用户上传文件
+backend/data/uploads/
+
+# 整个 data 目录兜底（如不希望保留目录结构）
+# backend/data/
+
+# 日志
+backend/logs/
+backend/*.log
+backend/.log/
+*.log
+logs/
+
+# 临时文件
+backend/tmp/
+backend/.tmp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# =========================================================
+# 4. 环境变量与敏感信息（绝不提交）
+# =========================================================
+
+# 后端 .env
+backend/.env
+backend/.env.local
+backend/.env.*.local
+backend/.env.production
+backend/.env.development
+backend/.env.test
+!.env.example
+
+# 前端环境（如果未来使用 Vite env）
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/.env.production
+frontend/.env.development
+frontend/.env.test
+!.env.example
+
+# 密钥、证书、PEM
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+secrets/
+.secrets/
+
+# =========================================================
+# 5. Node / Vue / Vite（前端）
+# =========================================================
+
+node_modules/
+.pnpm-store/
+.pnpm-debug.log*
+
+# 构建产物
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/.cache/
+frontend/.parcel-cache/
+frontend/.next/
+frontend/.nuxt/
+frontend/.svelte-kit/
+frontend/.out/
+frontend/storybook-static/
+
+# TypeScript 增量构建
+frontend/*.tsbuildinfo
+frontend/tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# Vite 缓存
+.vite/
+
+# 覆盖率
+frontend/coverage/
+frontend/.nyc_output/
+
+# 调试与开发
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/yarn.lock.bak
+frontend/pnpm-debug.log*
+frontend/lerna-debug.log*
+
+# 包管理锁定差异（保留主锁）
+# ⚠️ 仓库同时提供 package-lock.json 与 pnpm-lock.yaml，二者择一为权威
+# 默认提交 pnpm-lock.yaml（推荐）；如团队只用 npm，请同步提交 package-lock.json
+frontend/package-lock.json
+# 取消下一行注释可改用 npm 锁：
+# frontend/pnpm-lock.yaml
+
+# 组件库本地依赖
+frontend/.pnp.*
+
+# 单元测试
+frontend/jest/
+frontend/.jest-cache/
+
+# =========================================================
+# 6. 测试与覆盖率产物
+# =========================================================
+
+# 后端测试
+backend/tests/
+backend/pytest.ini
+backend/.pytest_cache/
+backend/htmlcov/
+backend/.coverage
+
+# 前端测试
+frontend/coverage/
+frontend/junit.xml
+frontend/test-results/
+
+# =========================================================
+# 7. 备份与归档
+# =========================================================
+
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
+*.gz
+*.bz2
+*.xz
+*.iso
+backups/
+backup/
+*.backup
+*.bak
+
+# =========================================================
+# 8. 文档构建产物（DocWeaver / MkDocs / Sphinx）
+# =========================================================
+
+docs/_build/
+docs/site/
+docs/.docweaver/
+docs/build/
+site/
+public/
+
+# =========================================================
+# 9. 国际化翻译缓存
+# =========================================================
+
+*.mo
+*.pot
+.cache/
+.i18n/
+
+# =========================================================
+# 10. 杂项
+# =========================================================
+
+# 任务运行器
+.task/
+.tasks/
+
+# 临时演示数据
+test/tmp/
+test/.tmp/
+test/cache/
+
+# 本地笔记（可选：演示数据可以提交，个人笔记建议排除）
+# notes/
+# scratch.md
+TODO.local.md
+
+# 性能与压测报告
+perf-results/
+loadtest/
+*.bench

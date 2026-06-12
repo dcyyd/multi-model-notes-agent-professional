@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="多模型智能协作笔记系统 - 由 AI 驱动的现代化知识管理平台" />
+    <meta name="theme-color" content="#3461ff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d101a" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%233461ff'/><stop offset='50%25' stop-color='%231c37c9'/><stop offset='100%25' stop-color='%238b5cf6'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='url(%23g)'/><text x='50%25' y='54%25' text-anchor='middle' font-family='-apple-system,Inter,sans-serif' font-size='30' font-weight='800' fill='white' dominant-baseline='middle'>N</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://rsms.me/" />
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
+    <title>多模型智能协作笔记系统</title>
+    <script>
+      // Prevent theme flash & apply persisted preferences before Vue mounts
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme') || 'system';
+          var lang = localStorage.getItem('lang') || 'zh-CN';
+          var dark =
+            theme === 'dark' ||
+            (theme === 'system' &&
+              window.matchMedia &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (dark) document.documentElement.classList.add('dark');
+          document.documentElement.lang = lang === 'en-US' ? 'en' : 'zh-CN';
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

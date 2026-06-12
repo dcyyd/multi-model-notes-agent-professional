@@ -1,0 +1,134 @@
+{
+  "generator": "DocWeaver",
+  "version": "2.0.0",
+  "project": {
+    "name": "Multi Model Notes Agent Professional Edition",
+    "short_name": "MMNA Pro",
+    "version": "2.0.0",
+    "release_date": "2026-06-12",
+    "description": "面向个人与小型团队的笔记 + 知识库 + RAG 智能问答工作台。基于 FastAPI + Vue 3 全栈实现，零外部服务依赖，支持本地降级流式输出。",
+    "homepage": "docs/ARCHITECTURE.md",
+    "license": "见仓库根目录 LICENSE"
+  },
+  "documents": [
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "title": "架构设计",
+      "category": "design",
+      "audience": ["developer", "architect", "maintainer"],
+      "summary": "基于 C4 模型的系统架构文档：系统上下文、容器视图、组件视图、数据模型、关键数据流、安全设计、扩展点与已知限制。",
+      "model": "c4",
+      "diagrams": ["mermaid"],
+      "weight": 1,
+      "updated_at": "2026-06-12"
+    },
+    {
+      "path": "docs/API.md",
+      "title": "接口文档",
+      "category": "reference",
+      "audience": ["developer", "integrator"],
+      "summary": "按模块整理的完整 REST 接口文档：通用约定、鉴权、SSE 协议、角色与配额、请求/响应示例、curl 调用示例。",
+      "weight": 2,
+      "updated_at": "2026-06-12"
+    },
+    {
+      "path": "docs/RAG 问答怎么使用.md",
+      "title": "RAG 问答使用教程",
+      "category": "guide",
+      "audience": ["user", "developer"],
+      "summary": "RAG 智能问答功能的完整使用教程：RAG 概念、三步上手、算法内部机制、参数调优、SSE 流式协议、提问模板、故障排查、演示场景脚本。",
+      "weight": 3,
+      "updated_at": "2026-06-12"
+    },
+    {
+      "path": "docs/FAQ.md",
+      "title": "常见问题",
+      "category": "guide",
+      "audience": ["user", "developer", "operator"],
+      "summary": "8 大类共 49 个常见问题：安装启动、账户权限、笔记编辑器、文档知识库、RAG AI、管理后台、性能限制、部署安全。",
+      "weight": 4,
+      "updated_at": "2026-06-12"
+    },
+    {
+      "path": "docs/DEPLOY.md",
+      "title": "部署与环境配置",
+      "category": "operations",
+      "audience": ["operator", "devops"],
+      "summary": "完整的部署与运维指南：环境矩阵、系统要求、本地自检、生产部署（systemd + Nginx + HTTPS）、数据持久化、健康检查、升级与回滚策略、运维检查清单。",
+      "weight": 5,
+      "updated_at": "2026-06-12"
+    },
+    {
+      "path": "docs/CONTRIBUTING.md",
+      "title": "贡献指南",
+      "category": "operations",
+      "audience": ["contributor", "developer"],
+      "summary": "贴合实际项目结构的贡献指南：开发环境、代码组织、分支策略、提交规范、PR 流程、编码规范、测试、安全披露、常见贡献场景速查。",
+      "weight": 6,
+      "updated_at": "2026-06-12"
+    },
+    {
+      "path": "docs/CHANGELOG.md",
+      "title": "更新日志",
+      "category": "reference",
+      "audience": ["user", "maintainer"],
+      "summary": "遵循 Keep a Changelog 1.1.0 与 Semantic Versioning 2.0.0 的版本变更记录：分类、Unreleased、v2.0.0、维护要求、发布流程。",
+      "weight": 7,
+      "updated_at": "2026-06-12"
+    }
+  ],
+  "taxonomy": {
+    "categories": [
+      {"id": "design", "label": "架构设计", "icon": "blueprint"},
+      {"id": "reference", "label": "参考手册", "icon": "book"},
+      {"id": "guide", "label": "使用教程", "icon": "compass"},
+      {"id": "operations", "label": "运维贡献", "icon": "wrench"}
+    ],
+    "audiences": [
+      {"id": "user", "label": "终端用户"},
+      {"id": "developer", "label": "开发者"},
+      {"id": "architect", "label": "架构师"},
+      {"id": "maintainer", "label": "维护者"},
+      {"id": "operator", "label": "运维"},
+      {"id": "devops", "label": "DevOps"},
+      {"id": "contributor", "label": "贡献者"},
+      {"id": "integrator", "label": "集成方"}
+    ]
+  },
+  "structure": {
+    "single_file": false,
+    "entry": "docs/ARCHITECTURE.md",
+    "nav": [
+      "docs/ARCHITECTURE.md",
+      "docs/API.md",
+      "docs/RAG 问答怎么使用.md",
+      "docs/FAQ.md",
+      "docs/DEPLOY.md",
+      "docs/CONTRIBUTING.md",
+      "docs/CHANGELOG.md"
+    ]
+  },
+  "build": {
+    "format": "markdown",
+    "renderer": "docweaver",
+    "theme": "light-dark",
+    "search": true,
+    "toc": true,
+    "i18n": ["zh-CN", "en-US"]
+  },
+  "integrity": {
+    "checks": [
+      "internal_links",
+      "code_blocks_language",
+      "mermaid_diagrams",
+      "ascii_tables",
+      "no_dead_anchors"
+    ],
+    "last_validated_at": "2026-06-12"
+  },
+  "stats": {
+    "total_documents": 7,
+    "total_words_approx": 38000,
+    "languages": ["zh-CN"]
+  }
+}

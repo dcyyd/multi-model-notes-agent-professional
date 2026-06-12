@@ -1,0 +1,80 @@
+# =========================================================
+# Multi Model Notes Agent · Git 属性配置
+# 用于统一行尾、解决跨平台协作问题
+# =========================================================
+
+# 1. 默认行为：检出 LF，提交 LF
+*               text=auto eol=lf
+
+# 2. 明确指定文本文件（防止被误判为二进制）
+*.py            text eol=lf
+*.pyi           text eol=lf
+*.js            text eol=lf
+*.cjs           text eol=lf
+*.mjs           text eol=lf
+*.ts            text eol=lf
+*.tsx           text eol=lf
+*.vue           text eol=lf
+*.json          text eol=lf
+*.jsonc         text eol=lf
+*.md            text eol=lf
+*.markdown      text eol=lf
+*.yml           text eol=lf
+*.yaml          text eol=lf
+*.toml          text eol=lf
+*.ini           text eol=lf
+*.cfg           text eol=lf
+*.conf          text eol=lf
+*.sh            text eol=lf
+*.bat           text eol=crlf
+*.cmd           text eol=crlf
+*.ps1           text eol=crlf
+*.html          text eol=lf
+*.css           text eol=lf
+*.scss          text eol=lf
+*.sass          text eol=lf
+*.less          text eol=lf
+*.xml           text eol=lf
+*.svg           text eol=lf
+*.txt           text eol=lf
+*.gitignore     text eol=lf
+*.gitattributes text eol=lf
+*.editorconfig  text eol=lf
+*.env.example   text eol=lf
+
+# 3. 明确指定二进制文件（防止 Git 误改行尾 / 试图做差异）
+*.png           binary
+*.jpg           binary
+*.jpeg          binary
+*.gif           binary
+*.ico           binary
+*.webp          binary
+*.pdf           binary
+*.zip           binary
+*.tar           binary
+*.gz            binary
+*.7z            binary
+*.woff          binary
+*.woff2         binary
+*.ttf           binary
+*.otf           binary
+*.eot           binary
+*.mp4           binary
+*.mp3           binary
+*.wav           binary
+*.mov           binary
+*.ppt           binary
+*.pptx          binary
+*.doc           binary
+*.docx          binary
+*.xls           binary
+*.xlsx          binary
+
+# 4. 导出差异时使用 difflib（不依赖外部工具）
+*.docx          diff=word
+*.pdf           diff=pdf
+
+# 5. 语言统计：避免某些文件干扰统计
+package-lock.json  -diff
+pnpm-lock.yaml     -diff
+yarn.lock          -diff
