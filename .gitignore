@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # =========================================================
 # Multi Model Notes Agent · Professional Edition
 # Git 排除文件清单
@@ -349,3 +350,23 @@ TODO.local.md
 perf-results/
 loadtest/
 *.bench
+=======
+# Build and Release Folders
+bin-debug/
+bin-release/
+[Oo]bj/
+[Bb]in/
+
+# Other files and folders
+.settings/
+
+# Executables
+*.swf
+*.air
+*.ipa
+*.apk
+
+# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
+# should NOT be excluded as they contain compiler settings and other important
+# information for Eclipse / Flash Builder.
+>>>>>>> 6a4df3848580a36de39505e8377f40909834c933
